@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "searchmyticket.com"
+        }
+      ],
+      "destination": "https://www.searchmyticket.com/:path*",
+      "permanent": true
+    }
+  ]
+}

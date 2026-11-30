@@ -4,8 +4,68 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Know what to check before departure.">
-<title>Ticket Information Hub | searchmyticket.com</title>
+<meta name="description" content="Practical flight ticket, check-in and travel preparation guidance, with clear reminders to verify details with your airline.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-video-preview:-1">
+<meta name="googlebot" content="index,follow">
+
+<link rel="canonical" href="https://www.searchmyticket.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="searchmyticket.com">
+<meta property="og:title" content="Flight Ticket and Travel Preparation Guide | searchmyticket.com">
+<meta property="og:description" content="Practical flight ticket, check-in and travel preparation guidance.">
+<meta property="og:url" content="https://www.searchmyticket.com/">
+<meta property="og:image" content="https://www.searchmyticket.com/images/airport-departure-travel-illustration.svg">
+<meta property="og:image:alt" content="Original illustration of an airport terminal, departing airplane, and traveler">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="800">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Flight Ticket and Travel Preparation Guide | searchmyticket.com">
+<meta name="twitter:description" content="Practical flight ticket, check-in and travel preparation guidance.">
+<meta name="twitter:image" content="https://www.searchmyticket.com/images/airport-departure-travel-illustration.svg">
+<title>Flight Ticket and Travel Preparation Guide | searchmyticket.com</title>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.searchmyticket.com/#organization",
+      "name": "searchmyticket.com",
+      "url": "https://www.searchmyticket.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.searchmyticket.com/#website",
+      "url": "https://www.searchmyticket.com/",
+      "name": "searchmyticket.com",
+      "publisher": {"@id": "https://www.searchmyticket.com/#organization"},
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.searchmyticket.com/#webpage",
+      "url": "https://www.searchmyticket.com/",
+      "name": "Flight Ticket and Travel Preparation Guide",
+      "description": "Practical flight ticket, check-in and travel preparation guidance.",
+      "isPartOf": {"@id": "https://www.searchmyticket.com/#website"},
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.searchmyticket.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.searchmyticket.com/"
+        }
+      ]
+    }
+  ]
+}
+</script>
 
 <style>
 :root{
@@ -163,6 +223,11 @@ main{
   gap:20px;
 }
 
+.media-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  margin-top:35px;
+}
+
 .card{
   background:white;
   padding:30px;
@@ -193,6 +258,47 @@ main{
   border-left:4px solid var(--accent);
   background:#fff;
   border-radius:5px;
+}
+
+.gallery{
+  margin-top:42px;
+}
+
+.gallery h2{
+  font-size:1.8rem;
+}
+
+.gallery figure{
+  margin:0;
+  overflow:hidden;
+  background:white;
+  border:1px solid #e6ebf0;
+  border-radius:15px;
+  box-shadow:0 8px 24px #14273d09;
+}
+
+.gallery img{
+  display:block;
+  width:100%;
+  height:auto;
+}
+
+.gallery figcaption{
+  padding:16px 20px;
+  color:var(--muted);
+}
+
+.resource-list{
+  padding-left:22px;
+}
+
+.resource-list li{
+  margin:8px 0;
+}
+
+.resource-list a{
+  color:var(--accent);
+  font-weight:600;
 }
 
 footer{
@@ -299,32 +405,21 @@ footer{
     <nav class="header-nav" aria-label="Main navigation">
 
       <a href="#home">Home</a>
-      <a href="#documents">External Documents</a>
+      <a href="#guidance">Travel guidance</a>
+      <a href="#gallery">Travel illustration</a>
+      <a href="#media">News and videos</a>
+      <a href="#documents">External resources</a>
 
-      <!-- SCRIBD DOCUMENT DROPDOWN -->
+      <!-- QUIZLET STUDY GUIDE LINKS -->
       <details class="dropdown">
-        <summary>View Documents</summary>
+        <summary>Southwest study guides</summary>
 
         <div class="dropdown-menu">
-          <a href="https://www.scribd.com/document/1098878643/Wofgvv-6-pdf" target="_blank" rel="noopener noreferrer">Document 1</a>
-          <a href="https://www.scribd.com/document/1098878647/Wofgvv-3-pdf" target="_blank" rel="noopener noreferrer">Document 2</a>
-          <a href="https://www.scribd.com/document/1098878653/Wofgvv-2-pdf" target="_blank" rel="noopener noreferrer">Document 3</a>
-          <a href="https://www.scribd.com/document/1098878639/Wofgvv-1-pdf" target="_blank" rel="noopener noreferrer">Document 4</a>
-          <a href="https://www.scribd.com/document/1098878652/UMP-79-compressed-pdf" target="_blank" rel="noopener noreferrer">Document 5</a>
-          <a href="https://www.scribd.com/document/1098878642/UMP-78-compressed-pdf" target="_blank" rel="noopener noreferrer">Document 6</a>
-          <a href="https://www.scribd.com/document/1098878641/UMP-77-compressed-pdf" target="_blank" rel="noopener noreferrer">Document 7</a>
-          <a href="https://www.scribd.com/document/1098878651/UMP-76-compressed-pdf" target="_blank" rel="noopener noreferrer">Document 8</a>
+          <a href="https://quizlet.com/study-guides/southwest-airlines-name-corrections-and-missed-flight-policy-72b01434-7837-4bf0-8fb1-eab9a03e1a2c?i=7f2er1&amp;x=13qt" target="_blank" rel="noopener noreferrer">Southwest Airlines name corrections and missed flight policy study guide</a>
+          <a href="https://quizlet.com/study-guides/southwest-airlines-missed-flight-and-name-correction-policie-e7f865bc-0596-4ee7-bec8-d10b472ac305?i=7f2er1&amp;x=13qt" target="_blank" rel="noopener noreferrer">Southwest Airlines missed flight and name correction policy study guide</a>
+          <a href="https://quizlet.com/study-guides/magic-note-e022f791-be9c-455c-8920-789c0d9f599c?i=7f2er1&amp;x=13qt" target="_blank" rel="noopener noreferrer">Quizlet Magic Note study guide</a>
         </div>
       </details>
-
-      <!-- ALTROCONSUMO LINK -->
-      <a
-        href="https://www.altroconsumo.it/reclamare/i-miei-reclami/dettagli-reclamo/-E2-9C-88-E3-80-8Egu-C3-ADa-aerom-C3-A9xico-C2-AE-respuesta-r/53abf4c546f0162f83"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        External Complaint Resource
-      </a>
 
     </nav>
   </div>
@@ -346,7 +441,7 @@ footer{
 </div>
 
 <!-- MAIN CONTENT -->
-<main class="wrap">
+<main class="wrap" id="guidance">
 
   <div class="intro">
     <h2>Ticket Information Hub</h2>
@@ -398,6 +493,34 @@ footer{
     </p>
   </aside>
 
+  <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+    <h2 id="gallery-title">Travel planning illustration</h2>
+    <figure>
+      <img
+        src="/images/airport-departure-travel-illustration.svg"
+        alt="Original airport travel illustration showing a traveler with carry-on luggage in a terminal as an airplane departs"
+        width="1200"
+        height="800"
+        loading="lazy"
+        decoding="async"
+      >
+      <figcaption>
+        Original editorial illustration for this flight preparation guide; it is not a photograph of a specific airport.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="grid media-grid" id="media" aria-label="Travel news and videos">
+    <article class="card">
+      <h2>Travel news</h2>
+      <p>No verified, recently published news articles are available yet. Articles will be added only with verifiable sources, authors and publication dates.</p>
+    </article>
+    <article class="card">
+      <h2>Travel videos</h2>
+      <p>No video files or authorized video embeds have been provided. The Southwest resources below are study guides, not video pages. Video thumbnails can have descriptive alt text when real video assets are supplied.</p>
+    </article>
+  </section>
+
 </main>
 
 <!-- FOOTER -->
@@ -414,18 +537,17 @@ footer{
         </p>
       </div>
 
-      <div>
-        <h3 class="footer-title">External Documents</h3>
+      <div id="documents">
+        <h3 class="footer-title">Southwest Airlines study guides</h3>
 
-        <nav class="footer-links" aria-label="External documents">
-          <a href="https://www.scribd.com/document/1098878643/Wofgvv-6-pdf" target="_blank" rel="noopener noreferrer">Document 1</a>
-          <a href="https://www.scribd.com/document/1098878647/Wofgvv-3-pdf" target="_blank" rel="noopener noreferrer">Document 2</a>
-          <a href="https://www.scribd.com/document/1098878653/Wofgvv-2-pdf" target="_blank" rel="noopener noreferrer">Document 3</a>
-          <a href="https://www.scribd.com/document/1098878639/Wofgvv-1-pdf" target="_blank" rel="noopener noreferrer">Document 4</a>
-          <a href="https://www.scribd.com/document/1098878652/UMP-79-compressed-pdf" target="_blank" rel="noopener noreferrer">Document 5</a>
-          <a href="https://www.scribd.com/document/1098878642/UMP-78-compressed-pdf" target="_blank" rel="noopener noreferrer">Document 6</a>
-          <a href="https://www.scribd.com/document/1098878641/UMP-77-compressed-pdf" target="_blank" rel="noopener noreferrer">Document 7</a>
-          <a href="https://www.scribd.com/document/1098878651/UMP-76-compressed-pdf" target="_blank" rel="noopener noreferrer">Document 8</a>
+        <nav aria-label="External Southwest Airlines study guides">
+          <p>Quizlet study guides about Southwest Airlines name corrections and missed flights:</p>
+          <ul class="resource-list">
+            <li><a href="https://quizlet.com/study-guides/southwest-airlines-name-corrections-and-missed-flight-policy-72b01434-7837-4bf0-8fb1-eab9a03e1a2c?i=7f2er1&amp;x=13qt" target="_blank" rel="noopener noreferrer">Southwest Airlines name corrections and missed flight policy study guide</a></li>
+            <li><a href="https://quizlet.com/study-guides/southwest-airlines-missed-flight-and-name-correction-policie-e7f865bc-0596-4ee7-bec8-d10b472ac305?i=7f2er1&amp;x=13qt" target="_blank" rel="noopener noreferrer">Southwest Airlines missed flight and name correction policy study guide</a></li>
+            <li><a href="https://quizlet.com/study-guides/magic-note-e022f791-be9c-455c-8920-789c0d9f599c?i=7f2er1&amp;x=13qt" target="_blank" rel="noopener noreferrer">Quizlet Magic Note study guide</a></li>
+          </ul>
+          <p>These third-party study guides are not official airline policy. Confirm current rules with Southwest Airlines before travel.</p>
         </nav>
       </div>
 
@@ -437,13 +559,7 @@ footer{
         &middot; Informational content only.
       </p>
 
-      <a
-        href="https://www.altroconsumo.it/reclamare/i-miei-reclami/dettagli-reclamo/-E2-9C-88-E3-80-8Egu-C3-ADa-aerom-C3-A9xico-C2-AE-respuesta-r/53abf4c546f0162f83"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        External Travel Complaint Resource
-      </a>
+      <span>Quizlet resources are independently hosted and are not owned by searchmyticket.com.</span>
     </div>
 
   </div>
