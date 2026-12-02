@@ -372,6 +372,10 @@ def run() -> int:
                 continue
             if parsed_absolute.hostname == "www.searchmyticket.com":
                 internal_link_count += 1
+                if parsed_absolute.path in {"/resources", "/resources/feed.xml", "/discovery-sitemap.xml"}:
+                    # Served by the production Cloudflare Worker, not a local HTML file.
+                    warnings.append(f"{relative_path}: Worker route requires live verification: {href}")
+                    continue
                 target_file = local_file_for_url(absolute_href)
                 if target_file is None:
                     issues.append(f"{relative_path}: broken internal link {href}")
@@ -527,10 +531,12 @@ def run() -> int:
         (ROOT / name).write_bytes(contents)
 
     index_root = ET.Element(f"{{{SITEMAP_NS}}}sitemapindex")
-    for name in outputs:
+    for name in [*outputs, "discovery-sitemap.xml"]:
+        if name in ("video-sitemap.xml", "news-sitemap.xml") and len(ET.fromstring(outputs[name])) == 0:
+            continue
         sitemap_node = ET.SubElement(index_root, f"{{{SITEMAP_NS}}}sitemap")
         add_text(sitemap_node, f"{{{SITEMAP_NS}}}loc", f"{SITE_URL}/{name}")
-        add_text(sitemap_node, f"{{{SITEMAP_NS}}}lastmod", now.date().isoformat())
+
     (ROOT / "sitemap-index.xml").write_bytes(xml_bytes(index_root))
 
     report_lines = [
