@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title description">
+  <title id="title">Airport departure travel illustration</title>
+  <desc id="description">An original editorial illustration of an airport terminal, departing airplane, and traveler.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8eee9"/>
+      <stop offset="1" stop-color="#dce8f1"/>
+    </linearGradient>
+    <linearGradient id="terminal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#e7edf2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="964" cy="170" r="72" fill="#e7b46d"/>
+  <path d="M0 560h1200v240H0z" fill="#c6d4df"/>
+  <path d="M68 370h730l102 190H68z" fill="url(#terminal)" stroke="#b8c7d2" stroke-width="8"/>
+  <path d="M122 422h112v138H122zm164 0h112v138H286zm164 0h112v138H450zm164 0h112v138H614z" fill="#a9c5d5"/>
+  <path d="M84 370h702" stroke="#b15d38" stroke-width="16"/>
+  <path d="M160 588h668" stroke="#72869a" stroke-width="16"/>
+  <path d="M870 332l93-28 58-102 28 8-29 91 103-32 31 16-117 66 40 95-28 8-70-81-91 45-18-14 68-61-65 11z" fill="#496d89"/>
+  <path d="M900 692c15-111 53-167 116-167s102 56 117 167" fill="#b15d38"/>
+  <circle cx="1016" cy="491" r="42" fill="#d99d79"/>
+  <path d="M973 486c8-55 86-69 111-23l-5 24-19-20-19 13-27-13-25 23z" fill="#26394c"/>
+  <path d="M978 666h78v126h-78z" fill="#253b52"/>
+  <path d="M1092 636h74v120h-74z" fill="#e7b46d" stroke="#253b52" stroke-width="10"/>
+  <path d="M1110 636v-19c0-20 38-20 38 0v19" fill="none" stroke="#253b52" stroke-width="9"/>
+  <path d="M65 720h1070" stroke="#8195a7" stroke-width="12" stroke-linecap="round"/>
+</svg>

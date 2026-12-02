@@ -1,0 +1,524 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Practical flight ticket, check-in and travel preparation guidance, with clear reminders to verify details with your airline.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-video-preview:-1">
+<meta name="googlebot" content="index,follow">
+
+<link rel="alternate" type="application/atom+xml" title="Travel resource updates" href="/resources/feed.xml">
+<link rel="canonical" href="https://www.searchmyticket.com/">
+<title>Flight Ticket and Travel Preparation Guide | SearchMyTicket</title>
+
+<style>
+:root{
+  --accent:#b15d38;
+  --ink:#182638;
+  --muted:#59677a;
+  --bg:#f5f7fa;
+}
+
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.65;
+}
+
+header{
+  background:white;
+  border-bottom:1px solid #e7ebef;
+}
+
+.wrap{
+  max-width:1050px;
+  margin:auto;
+  padding:0 24px;
+}
+
+.header-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.brand{
+  padding:22px 0;
+  font-weight:800;
+  letter-spacing:.2px;
+  color:var(--accent);
+  font-size:1.15rem;
+}
+
+.header-nav{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.header-nav a{
+  color:var(--accent);
+  font-size:.9rem;
+  font-weight:600;
+  text-decoration:none;
+}
+
+.header-nav a:hover{
+  text-decoration:underline;
+}
+
+/* DOCUMENT DROPDOWN */
+.dropdown{
+  position:relative;
+}
+
+.dropdown summary{
+  color:var(--accent);
+  font-size:.9rem;
+  font-weight:600;
+  cursor:pointer;
+  list-style:none;
+}
+
+.dropdown summary::-webkit-details-marker{
+  display:none;
+}
+
+.dropdown summary::after{
+  content:" ▾";
+}
+
+.dropdown-menu{
+  position:absolute;
+  top:100%;
+  right:0;
+  width:230px;
+  padding:12px;
+  background:white;
+  border:1px solid #e6ebf0;
+  border-radius:10px;
+  box-shadow:0 10px 30px #14273d20;
+  z-index:100;
+}
+
+.dropdown-menu a{
+  display:block;
+  padding:8px 12px;
+  border-radius:5px;
+  color:var(--ink);
+  font-size:.85rem;
+}
+
+.dropdown-menu a:hover{
+  background:#f8eee9;
+  text-decoration:none;
+}
+
+.hero{
+  background:linear-gradient(125deg,var(--accent),#172d4a);
+  color:white;
+  padding:88px 0 96px;
+}
+
+.eyebrow{
+  text-transform:uppercase;
+  letter-spacing:3px;
+  font-size:.78rem;
+  opacity:.8;
+}
+
+h1{
+  font-size:clamp(2.3rem,5vw,4rem);
+  line-height:1.15;
+  margin:16px 0;
+}
+
+.hero p{
+  font-size:1.15rem;
+  max-width:650px;
+  opacity:.9;
+}
+
+main{
+  padding:58px 0 80px;
+}
+
+.intro{
+  max-width:720px;
+  margin-bottom:30px;
+}
+
+.intro h2{
+  font-size:1.8rem;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.media-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  margin-top:35px;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border:1px solid #e6ebf0;
+  border-radius:15px;
+  box-shadow:0 8px 24px #14273d09;
+}
+
+.num{
+  font-weight:800;
+  color:var(--accent);
+  font-size:.85rem;
+}
+
+.card h2{
+  font-size:1.25rem;
+  margin:16px 0 8px;
+}
+
+.card p{
+  color:var(--muted);
+  margin:0;
+}
+
+.note{
+  margin-top:35px;
+  padding:24px;
+  border-left:4px solid var(--accent);
+  background:#fff;
+  border-radius:5px;
+}
+
+.gallery{
+  margin-top:42px;
+}
+
+.gallery h2{
+  font-size:1.8rem;
+}
+
+.gallery figure{
+  margin:0;
+  overflow:hidden;
+  background:white;
+  border:1px solid #e6ebf0;
+  border-radius:15px;
+  box-shadow:0 8px 24px #14273d09;
+}
+
+.gallery img{
+  display:block;
+  width:100%;
+  height:auto;
+}
+
+.gallery figcaption{
+  padding:16px 20px;
+  color:var(--muted);
+}
+
+.resource-list{
+  padding-left:22px;
+}
+
+.resource-list li{
+  margin:8px 0;
+}
+
+.resource-list a{
+  color:var(--accent);
+  font-weight:600;
+}
+
+footer{
+  border-top:1px solid #e2e7ec;
+  padding:35px 0;
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+.footer-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.footer-title{
+  font-size:1rem;
+  font-weight:700;
+  color:var(--ink);
+  margin:0 0 12px;
+}
+
+.footer-links{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px 22px;
+}
+
+.footer-links a{
+  color:var(--accent);
+  text-decoration:none;
+  font-weight:600;
+}
+
+.footer-links a:hover{
+  text-decoration:underline;
+}
+
+.footer-bottom{
+  margin-top:25px;
+  padding-top:20px;
+  border-top:1px solid #e2e7ec;
+}
+
+.footer-bottom a{
+  color:var(--accent);
+  font-weight:600;
+  text-decoration:none;
+}
+
+.footer-bottom a:hover{
+  text-decoration:underline;
+}
+
+@media(max-width:700px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+
+  .hero{
+    padding:60px 0;
+  }
+
+  main{
+    padding:40px 0;
+  }
+
+  .header-inner,
+  .footer-inner{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .brand{
+    padding-bottom:0;
+  }
+
+  .header-nav{
+    padding-bottom:20px;
+  }
+
+  .footer-links{
+    grid-template-columns:1fr;
+  }
+
+  .dropdown-menu{
+    right:auto;
+    left:0;
+    max-width:85vw;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap header-inner">
+    <div class="brand">searchmyticket.com</div>
+  
+    <nav class="header-nav" aria-label="Main navigation">
+
+      <a href="#home">Home</a>
+      <a href="#guidance">Travel guidance</a>
+      <a href="#gallery">Travel illustration</a>
+      <a href="#media">News and videos</a>
+      <a href="#documents">External resources</a>
+
+      <!-- QUIZLET STUDY GUIDE LINKS -->
+      <details class="dropdown">
+        <summary>Southwest study guides</summary>
+
+        <div class="dropdown-menu">
+          <a href="https://quizlet.com/study-guides/southwest-airlines-name-corrections-and-missed-flight-policy-72b01434-7837-4bf0-8fb1-eab9a03e1a2c?i=7f2er1&amp;x=13qt" target="_blank" rel="noopener noreferrer">Southwest Airlines name corrections and missed flight policy study guide</a>
+          <a href="https://quizlet.com/study-guides/southwest-airlines-missed-flight-and-name-correction-policie-e7f865bc-0596-4ee7-bec8-d10b472ac305?i=7f2er1&amp;x=13qt" target="_blank" rel="noopener noreferrer">Southwest Airlines missed flight and name correction policy study guide</a>
+          <a href="https://quizlet.com/study-guides/magic-note-e022f791-be9c-455c-8920-789c0d9f599c?i=7f2er1&amp;x=13qt" target="_blank" rel="noopener noreferrer">Quizlet Magic Note study guide</a>
+        </div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="home">
+  <section>
+    <h2>Additional Travel Resources</h2>
+    <p>Explore our collection of travel information
+       and reference materials.</p>
+
+    <a href="/resources">
+        Explore Travel Resources
+    </a>
+    <p><a href="/cheetah.html">How to find and check your flight ticket number</a></p>
+</section>
+  <div class="wrap">
+    <div class="eyebrow">
+      Travel information &amp; planning
+    </div>
+
+    <h1>Travel details, clearly explained</h1>
+
+    <p>
+      Know what to check before departure.
+    </p>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<main class="wrap" id="guidance">
+
+  <div class="intro">
+    <h2>Ticket Information Hub</h2>
+
+    <p>
+      Useful reminders and practical information to help
+      you prepare for your journey. Review the details
+      that matter before you travel.
+    </p>
+  </div>
+
+  <div class="grid">
+
+    <section class="card">
+      <span class="num">01</span>
+      <h2>Ticket versus itinerary</h2>
+      <p>
+        An itinerary describes your trip;
+        an issued ticket may have its own ticket number.
+      </p>
+    </section>
+
+    <section class="card">
+      <span class="num">02</span>
+      <h2>Check flight status</h2>
+      <p>
+        Confirm schedules through the operating airline
+        before leaving for the airport.
+      </p>
+    </section>
+
+    <section class="card">
+      <span class="num">03</span>
+      <h2>Prepare for check-in</h2>
+      <p>
+        Review check-in windows, identification rules
+        and baggage allowances.
+      </p>
+    </section>
+
+  </div>
+
+  <aside class="note">
+    <strong>Travel reminder</strong>
+    <p>
+      Schedules, fares and entry requirements can change.
+      Confirm important details with the relevant airline
+      or official authority before traveling.
+    </p>
+  </aside>
+
+  <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+    <h2 id="gallery-title">Travel planning illustration</h2>
+    <figure>
+      <img
+        src="/images/airport-departure-travel-illustration.svg"
+        alt="Original airport travel illustration showing a traveler with carry-on luggage in a terminal as an airplane departs"
+        width="1200"
+        height="800"
+        loading="lazy"
+        decoding="async"
+      >
+      <figcaption>
+        Original editorial illustration for this flight preparation guide; it is not a photograph of a specific airport.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="grid media-grid" id="media" aria-label="Travel news and videos">
+    <article class="card">
+      <h2>Travel news</h2>
+      <p>No verified, recently published news articles are available yet. Articles will be added only with verifiable sources, authors and publication dates.</p>
+    </article>
+    <article class="card">
+      <h2>Travel videos</h2>
+      <p>No video files or authorized video embeds have been provided. The Southwest resources below are study guides, not video pages. Video thumbnails can have descriptive alt text when real video assets are supplied.</p>
+    </article>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer id="documents">
+  <div class="wrap">
+
+    <div class="footer-inner">
+
+      <div>
+        <h3 class="footer-title">searchmyticket.com</h3>
+        <p>
+          Independent travel information and
+          flight ticket preparation resources.
+        </p>
+      </div>
+
+      <div id="documents">
+        <h3 class="footer-title">Southwest Airlines study guides</h3>
+
+        <nav aria-label="External Southwest Airlines study guides">
+          <p>Quizlet study guides about Southwest Airlines name corrections and missed flights:</p>
+          <ul class="resource-list">
+            <li><a href="https://quizlet.com/study-guides/southwest-airlines-name-corrections-and-missed-flight-policy-72b01434-7837-4bf0-8fb1-eab9a03e1a2c?i=7f2er1&amp;x=13qt" target="_blank" rel="noopener noreferrer">Southwest Airlines name corrections and missed flight policy study guide</a></li>
+            <li><a href="https://quizlet.com/study-guides/southwest-airlines-missed-flight-and-name-correction-policie-e7f865bc-0596-4ee7-bec8-d10b472ac305?i=7f2er1&amp;x=13qt" target="_blank" rel="noopener noreferrer">Southwest Airlines missed flight and name correction policy study guide</a></li>
+            <li><a href="https://quizlet.com/study-guides/magic-note-e022f791-be9c-455c-8920-789c0d9f599c?i=7f2er1&amp;x=13qt" target="_blank" rel="noopener noreferrer">Quizlet Magic Note study guide</a></li>
+          </ul>
+          <p>These third-party study guides are not official airline policy. Confirm current rules with Southwest Airlines before travel.</p>
+        </nav>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>
+        &copy; 2026 searchmyticket.com
+        &middot; Informational content only.
+      </p>
+
+      <span>Quizlet resources are independently hosted and are not owned by searchmyticket.com.</span>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
