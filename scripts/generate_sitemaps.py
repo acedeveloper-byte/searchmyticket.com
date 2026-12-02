@@ -23,6 +23,14 @@ IMAGE_NS = "http://www.google.com/schemas/sitemap-image/1.1"
 VIDEO_NS = "http://www.google.com/schemas/sitemap-video/1.1"
 NEWS_NS = "http://www.google.com/schemas/sitemap-news/0.9"
 SUPPORTED_IMAGES = {".avif", ".gif", ".jpeg", ".jpg", ".png", ".svg", ".webp"}
+SITEMAP_EXCLUDED_PAGES = {
+    "airport-checkin-guide.html",
+    "boarding-pass-guide.html",
+    "cabin-luggage-rules.html",
+    "travel-document-guide.html",
+    "airport-security-guide.html",
+    "connecting-flight-guide.html",
+}
 
 ET.register_namespace("", SITEMAP_NS)
 ET.register_namespace("image", IMAGE_NS)
@@ -264,6 +272,8 @@ def run() -> int:
 
     for path in html_files:
         relative_path = path.relative_to(ROOT).as_posix()
+        if path.name in SITEMAP_EXCLUDED_PAGES and path.parent == ROOT:
+            continue
         parser = PageParser()
         try:
             parser.feed(path.read_text(encoding="utf-8"))
@@ -547,6 +557,7 @@ def run() -> int:
         "## Sitemap totals",
         "",
         f"- Published HTML URLs: {len(sitemap_pages)}",
+        f"- Experiment pages excluded from generated sitemaps: {len(SITEMAP_EXCLUDED_PAGES)}",
         f"- Local image entries: {image_count}",
         f"- Valid VideoObject entries: {video_count}",
         f"- Eligible NewsArticle entries published in the last 48 hours: {news_count}",
