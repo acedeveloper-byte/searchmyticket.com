@@ -1,2 +1,11 @@
-<?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.searchmyticket.com/cheetah.html</loc></url><url><loc>https://www.searchmyticket.com/</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.searchmyticket.com/cheetah.html</loc></url>
+  <url><loc>https://www.searchmyticket.com/</loc></url>
+  <url><loc>https://www.searchmyticket.com/airport-checkin-guide.html</loc></url>
+  <url><loc>https://www.searchmyticket.com/airport-security-guide.html</loc></url>
+  <url><loc>https://www.searchmyticket.com/boarding-pass-guide.html</loc></url>
+  <url><loc>https://www.searchmyticket.com/cabin-luggage-rules.html</loc></url>
+  <url><loc>https://www.searchmyticket.com/connecting-flight-guide.html</loc></url>
+  <url><loc>https://www.searchmyticket.com/travel-document-guide.html</loc></url>
+</urlset>
