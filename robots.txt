@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
 
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://www.searchmyticket.com/sitemap-index.xml
 Sitemap: https://www.searchmyticket.com/discovery-sitemap.xml
